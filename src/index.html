@@ -14,8 +14,11 @@
 
   <link rel="icon" type="image/png" href="assets/icon/favicon.png" />
 
-  <!-- 加入 Leaflet CSS 樣式 -->
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <!--
+    Leaflet 嘅 CSS 由 src/global.scss @import 引入（跟 npm 版本，唔靠 CDN）。
+    以前喺呢度再 link 多次 unpkg 版本，會多一次外部請求；
+    而且 Leaflet 猜唔到 marker 圖示路徑時，就係用這條 link 亂拼出錯嘅網址。
+  -->
 
   <!-- add to homescreen for ios -->
   <meta name="mobile-web-app-capable" content="yes" />
